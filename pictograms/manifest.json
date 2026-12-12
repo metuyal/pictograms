@@ -2,20 +2,25 @@
   "pictograms": [
     {
       "id": "campaign",
-      "name": "Kampanya",
+      "name": "Campaign",
       "file": "lottie/campaign.json",
-      "category": "Kampanya"
+      "category": "Kampanya",
+      "tags": [
+        "kampanya",
+        "hediye",
+        "gift"
+      ]
     },
     {
       "id": "thumbs-up",
-      "name": "Beğeni",
+      "name": "Thumbs up",
       "file": "lottie/thumbs-up.json",
       "category": "Etkileşim",
       "tags": [
+        "beğeni",
         "beğen",
         "like",
         "onay",
-        "thumbs up",
         "başparmak"
       ]
     },
