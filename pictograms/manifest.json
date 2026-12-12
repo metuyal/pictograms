@@ -25,6 +25,19 @@
       ]
     },
     {
+      "id": "smile",
+      "name": "Smile",
+      "file": "lottie/smile.json",
+      "category": "Etkileşim",
+      "tags": [
+        "gülümseme",
+        "gülen yüz",
+        "mutlu",
+        "emoji",
+        "happy"
+      ]
+    },
+    {
       "id": "placeholder-02",
       "name": "Hediye",
       "file": "lottie/campaign.json",
