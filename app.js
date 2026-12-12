@@ -111,13 +111,19 @@
     return card;
   }
 
+  // Lower-case, drop Turkish/other accents and treat "-" "_" as spaces,
+  // so "yilbasi" finds "Yılbaşı" and "thumbs up" finds "thumbs-up".
+  const fold = (s) => String(s || "").toLocaleLowerCase("tr").replace(/ı/g, "i")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[-_]+/g, " ").replace(/\s+/g, " ").trim();
+  const haystack = (it) => it._search ??= fold([it.name, it.id, it.category, ...(it.tags || [])].join(" "));
+
   function render() {
-    const term = q.value.trim().toLocaleLowerCase("tr");
+    const term = fold(q.value);
     let shown = 0;
     for (const card of grid.children) {
       const it = card._item;
       const ok = (category === "Tümü" || it.category === category) &&
-        (!term || it.name.toLocaleLowerCase("tr").includes(term) || it.id.includes(term));
+        (!term || haystack(it).includes(term));
       card.hidden = !ok;
       if (ok) shown++;
     }
