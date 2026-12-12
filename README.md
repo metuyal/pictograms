@@ -33,8 +33,10 @@ pictograms/
 ```
 
 - `id`: indirilen dosyanın adı olur (`wallet.json`).
-- `name`: kartta görünen ad, aramada kullanılır.
+- `name`: kartta görünen ad.
+- Arama ad, `id`, kategori ve `tags` içinde yapılır; büyük/küçük harf ve Türkçe karakter farkı gözetmez (“yilbasi” → “Yılbaşı”).
 - `category`: filtre butonları buradan oluşur.
+- `tags` (isteğe bağlı): aramada ad dışında eşleşecek kelimeler, ör. `["like", "onay"]`.
 - `"placeholder": true`: kartta “Örnek” etiketi gösterir. Şu anki örnek kartların hepsi geçici olarak hediye paketi animasyonunu kullanıyor; gerçek pictogramlar geldikçe bu satırlar değiştirilecek.
 
 ## Yerelde açmak

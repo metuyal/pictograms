@@ -7,6 +7,19 @@
       "category": "Kampanya"
     },
     {
+      "id": "thumbs-up",
+      "name": "Beğeni",
+      "file": "lottie/thumbs-up.json",
+      "category": "Etkileşim",
+      "tags": [
+        "beğen",
+        "like",
+        "onay",
+        "thumbs up",
+        "başparmak"
+      ]
+    },
+    {
       "id": "placeholder-02",
       "name": "Hediye",
       "file": "lottie/campaign.json",
