@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pictogram Kütüphanesi</title>
+  <meta name="description" content="Design system pictogramlarının Lottie animasyonları. Üzerine gelince oynar, JSON olarak indirilebilir.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Pictogram Kütüphanesi</h1>
+      <p class="lead">Animasyonu görmek için bir pictogramın üzerine gel. Lottie dosyasını kartın köşesindeki “↓ JSON” butonuyla indirebilirsin.</p>
+      <div class="tools">
+        <label class="search">
+          <span class="sr">Pictogram ara</span>
+          <input id="q" type="search" placeholder="Pictogram ara…" autocomplete="off">
+        </label>
+        <div id="filters" class="filters" role="group" aria-label="Kategori"></div>
+        <p id="count" class="count" aria-live="polite"></p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <ul id="grid" class="grid"></ul>
+    <p id="empty" class="empty" hidden>Aramana uyan pictogram yok.</p>
+    <p id="error" class="empty" hidden>Pictogram listesi yüklenemedi. Siteyi bir web sunucusu üzerinden açtığından emin ol (README’ye bak).</p>
+  </main>
+
+  <template id="card-tpl">
+    <li class="card">
+      <button class="stage" type="button">
+        <span class="anim" aria-hidden="true"></span>
+        <span class="sr"></span>
+      </button>
+      <div class="meta">
+        <span class="name"></span>
+        <span class="tag" hidden>Örnek</span>
+      </div>
+      <button class="dl" type="button">↓ JSON</button>
+    </li>
+  </template>
+
+  <script src="vendor/lottie_light.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

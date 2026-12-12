@@ -1,0 +1,87 @@
+{
+  "pictograms": [
+    {
+      "id": "campaign",
+      "name": "Kampanya",
+      "file": "lottie/campaign.json",
+      "category": "Kampanya"
+    },
+    {
+      "id": "placeholder-02",
+      "name": "Hediye",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    },
+    {
+      "id": "placeholder-03",
+      "name": "Fırsat",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    },
+    {
+      "id": "placeholder-04",
+      "name": "Ödül",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    },
+    {
+      "id": "placeholder-05",
+      "name": "Sürpriz",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    },
+    {
+      "id": "placeholder-06",
+      "name": "Doğum günü",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    },
+    {
+      "id": "placeholder-07",
+      "name": "Bayram",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    },
+    {
+      "id": "placeholder-08",
+      "name": "Yılbaşı",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    },
+    {
+      "id": "placeholder-09",
+      "name": "Puan",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    },
+    {
+      "id": "placeholder-10",
+      "name": "Kupon",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    },
+    {
+      "id": "placeholder-11",
+      "name": "Promosyon",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    },
+    {
+      "id": "placeholder-12",
+      "name": "Kutlama",
+      "file": "lottie/campaign.json",
+      "category": "Örnek",
+      "placeholder": true
+    }
+  ]
+}
