@@ -59,19 +59,36 @@
     if (a.isPaused || a.currentFrame >= a.totalFrames - 1) a.goToAndPlay(0, true);
   }
 
+  // When the site runs as a claude.ai artifact, downloads go through its
+  // "downloads" capability; everywhere else a normal <a download> link is used.
+  let claudeDownloads = null;
+  const getClaudeDownloads = () => {
+    if (!claudeDownloads && window.claude?.use) claudeDownloads = window.claude.use("downloads").catch(() => null);
+    return claudeDownloads || Promise.resolve(null);
+  };
+  getClaudeDownloads(); // start early where available
+
+  async function saveFile(filename, text) {
+    const api = await getClaudeDownloads();
+    if (api) {
+      await api.save({ filename, data: text });
+      return;
+    }
+    const url = URL.createObjectURL(new Blob([text], { type: "application/json" }));
+    const a = Object.assign(document.createElement("a"), { href: url, download: filename });
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
   async function download(item, btn) {
     const label = btn.textContent;
     try {
-      const text = await getText(item.file);
-      const url = URL.createObjectURL(new Blob([text], { type: "application/json" }));
-      const a = Object.assign(document.createElement("a"), { href: url, download: item.id + ".json" });
-      document.body.append(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      await saveFile(item.id + ".json", await getText(item.file));
       btn.textContent = "İndirildi";
     } catch (err) {
-      btn.textContent = "Hata";
+      btn.textContent = err && err.code === "declined" ? "İptal" : "Hata";
       console.error(err);
     }
     setTimeout(() => (btn.textContent = label), 1500);
