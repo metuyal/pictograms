@@ -168,6 +168,45 @@
       ]
     },
     {
+      "id": "agenda",
+      "name": "Agenda",
+      "file": "lottie/agenda.json",
+      "category": "Zaman",
+      "tags": [
+        "ajanda",
+        "takvim",
+        "tarih",
+        "calendar",
+        "plan"
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "file": "lottie/business.json",
+      "category": "İş",
+      "tags": [
+        "çanta",
+        "iş",
+        "evrak çantası",
+        "briefcase",
+        "kurumsal"
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "file": "lottie/security.json",
+      "category": "Güvenlik",
+      "tags": [
+        "güvenlik",
+        "kilit",
+        "asma kilit",
+        "şifre",
+        "lock"
+      ]
+    },
+    {
       "id": "placeholder-02",
       "name": "Hediye",
       "file": "lottie/campaign.json",

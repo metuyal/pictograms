@@ -5,7 +5,7 @@ Design system pictogramlarının Lottie animasyonlarını listeleyen statik site
 - Tüm pictogramlar ızgarada dizilir; dinlenme halinde animasyonun son karesi (orijinal SVG görünümü) görünür.
 - Mouse ile üzerine gelince (dokunmatikte ya da klavyede tıklayınca) animasyon baştan oynar.
 - Kartın köşesinde beliren **↓ JSON** butonu Lottie dosyasını indirir.
-- İsimle arama ve kategori filtresi vardır.
+- Ad, kategori ve etiketlerle arama yapılır. Telefonda bir satırda 3 pictogram görünür.
 
 Sunucu tarafı kodu yoktur: HTML, CSS, JS ve `vendor/` içindeki `lottie-web` oynatıcısı (MIT lisansı) yeterlidir.
 
@@ -35,7 +35,7 @@ pictograms/
 - `id`: indirilen dosyanın adı olur (`wallet.json`).
 - `name`: kartta görünen ad.
 - Arama ad, `id`, kategori ve `tags` içinde yapılır; büyük/küçük harf ve Türkçe karakter farkı gözetmez (“yilbasi” → “Yılbaşı”).
-- `category`: filtre butonları buradan oluşur.
+- `category`: aramada kullanılan grup adı.
 - `tags` (isteğe bağlı): aramada ad dışında eşleşecek kelimeler, ör. `["like", "onay"]`.
 - `"placeholder": true`: kartta “Örnek” etiketi gösterir. Şu anki örnek kartların hepsi geçici olarak hediye paketi animasyonunu kullanıyor; gerçek pictogramlar geldikçe bu satırlar değiştirilecek.
 

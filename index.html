@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pictogram Kütüphanesi</title>
-  <meta name="claude:search" content="Design system pictogramlarının Lottie animasyonlarını listeleyen kütüphane sayfası. Kartlar ızgarada dizilir, üzerine gelince animasyon oynar ve köşedeki buton Lottie JSON dosyasını indirir. İsimle arama ve kategori filtresi vardır.">
+  <meta name="claude:search" content="Design system pictogramlarının Lottie animasyonlarını listeleyen kütüphane sayfası. Kartlar ızgarada dizilir, üzerine gelince animasyon oynar ve köşedeki buton Lottie JSON dosyasını indirir. İsimle ve etiketle arama yapılabilir.">
   <meta name="description" content="Design system pictogramlarının Lottie animasyonları. Üzerine gelince oynar, JSON olarak indirilebilir.">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -12,13 +12,11 @@
   <header class="top">
     <div class="wrap">
       <h1>Pictogram Kütüphanesi</h1>
-      <p class="lead">Animasyonu görmek için bir pictogramın üzerine gel. Lottie dosyasını kartın sağ altında beliren “↓ JSON” butonuyla indirebilirsin.</p>
       <div class="tools">
         <label class="search">
           <span class="sr">Pictogram ara</span>
           <input id="q" type="search" placeholder="Pictogram ara…" autocomplete="off">
         </label>
-        <div id="filters" class="filters" role="group" aria-label="Kategori"></div>
         <p id="count" class="count" aria-live="polite"></p>
       </div>
     </div>

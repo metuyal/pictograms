@@ -6,12 +6,10 @@
   const grid = document.getElementById("grid");
   const tpl = document.getElementById("card-tpl");
   const q = document.getElementById("q");
-  const filtersEl = document.getElementById("filters");
   const countEl = document.getElementById("count");
   const emptyEl = document.getElementById("empty");
 
   let items = [];
-  let category = "Tümü";
   const textCache = new Map(); // file -> Promise<string>
 
   const getText = (file) => {
@@ -122,30 +120,12 @@
     let shown = 0;
     for (const card of grid.children) {
       const it = card._item;
-      const ok = (category === "Tümü" || it.category === category) &&
-        (!term || haystack(it).includes(term));
+      const ok = !term || haystack(it).includes(term);
       card.hidden = !ok;
       if (ok) shown++;
     }
     countEl.textContent = `${shown} / ${items.length} pictogram`;
     emptyEl.hidden = shown > 0;
-  }
-
-  function renderFilters() {
-    const cats = ["Tümü", ...new Set(items.map((i) => i.category).filter(Boolean))];
-    filtersEl.replaceChildren(...cats.map((c) => {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.textContent = c;
-      b.setAttribute("aria-pressed", String(c === category));
-      b.addEventListener("click", () => {
-        category = c;
-        for (const x of filtersEl.children) x.setAttribute("aria-pressed", String(x === b));
-        render();
-      });
-      return b;
-    }));
-    filtersEl.hidden = cats.length < 3; // only "Tümü" + one category: no need for filters
   }
 
   q.addEventListener("input", render);
@@ -155,7 +135,6 @@
     .then((data) => {
       items = data.pictograms || [];
       grid.replaceChildren(...items.map(makeCard));
-      renderFilters();
       render();
     })
     .catch((err) => {
