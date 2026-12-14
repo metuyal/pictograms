@@ -51,6 +51,45 @@
       ]
     },
     {
+      "id": "love",
+      "name": "Love",
+      "file": "lottie/love.json",
+      "category": "Etkileşim",
+      "tags": [
+        "sevgi",
+        "kalp",
+        "beğeni",
+        "mesaj",
+        "heart"
+      ]
+    },
+    {
+      "id": "target",
+      "name": "Target",
+      "file": "lottie/target.json",
+      "category": "Başarı",
+      "tags": [
+        "hedef",
+        "ok",
+        "amaç",
+        "goal",
+        "dart"
+      ]
+    },
+    {
+      "id": "hourglass",
+      "name": "Hourglass",
+      "file": "lottie/hourglass.json",
+      "category": "Zaman",
+      "tags": [
+        "kum saati",
+        "bekleme",
+        "süre",
+        "zaman",
+        "timer"
+      ]
+    },
+    {
       "id": "placeholder-02",
       "name": "Hediye",
       "file": "lottie/campaign.json",
