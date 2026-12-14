@@ -90,6 +90,45 @@
       ]
     },
     {
+      "id": "party",
+      "name": "Party",
+      "file": "lottie/party.json",
+      "category": "Kampanya",
+      "tags": [
+        "parti",
+        "kutlama",
+        "konfeti",
+        "celebration",
+        "tebrik"
+      ]
+    },
+    {
+      "id": "under-construction",
+      "name": "Under construction",
+      "file": "lottie/under-construction.json",
+      "category": "Durum",
+      "tags": [
+        "yapım aşamasında",
+        "bakım",
+        "duba",
+        "inşaat",
+        "maintenance"
+      ]
+    },
+    {
+      "id": "warning",
+      "name": "Warning",
+      "file": "lottie/warning.json",
+      "category": "Durum",
+      "tags": [
+        "uyarı",
+        "dikkat",
+        "hata",
+        "alert",
+        "ünlem"
+      ]
+    },
+    {
       "id": "placeholder-02",
       "name": "Hediye",
       "file": "lottie/campaign.json",
