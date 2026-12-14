@@ -129,6 +129,45 @@
       ]
     },
     {
+      "id": "sad",
+      "name": "Sad",
+      "file": "lottie/sad.json",
+      "category": "Etkileşim",
+      "tags": [
+        "üzgün",
+        "mutsuz",
+        "ter",
+        "endişe",
+        "unhappy"
+      ]
+    },
+    {
+      "id": "cancel",
+      "name": "Cancel",
+      "file": "lottie/cancel.json",
+      "category": "Durum",
+      "tags": [
+        "iptal",
+        "belge",
+        "doküman",
+        "reddedildi",
+        "hata"
+      ]
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "file": "lottie/search.json",
+      "category": "Durum",
+      "tags": [
+        "arama",
+        "ara",
+        "büyüteç",
+        "belge",
+        "doküman"
+      ]
+    },
+    {
       "id": "placeholder-02",
       "name": "Hediye",
       "file": "lottie/campaign.json",
