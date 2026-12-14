@@ -38,6 +38,19 @@
       ]
     },
     {
+      "id": "award",
+      "name": "Award",
+      "file": "lottie/award.json",
+      "category": "Başarı",
+      "tags": [
+        "ödül",
+        "kupa",
+        "başarı",
+        "trophy",
+        "yıldız"
+      ]
+    },
+    {
       "id": "placeholder-02",
       "name": "Hediye",
       "file": "lottie/campaign.json",
