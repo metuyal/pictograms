@@ -37,7 +37,7 @@ pictograms/
 - Arama ad, `id`, kategori ve `tags` içinde yapılır; büyük/küçük harf ve Türkçe karakter farkı gözetmez (“yilbasi” → “Yılbaşı”).
 - `category`: aramada kullanılan grup adı.
 - `tags` (isteğe bağlı): aramada ad dışında eşleşecek kelimeler, ör. `["like", "onay"]`.
-- `"placeholder": true`: kartta “Örnek” etiketi gösterir. Şu anki örnek kartların hepsi geçici olarak hediye paketi animasyonunu kullanıyor; gerçek pictogramlar geldikçe bu satırlar değiştirilecek.
+- `"placeholder": true` (isteğe bağlı): kartta “Örnek” etiketi gösterir; henüz animasyonu hazır olmayan geçici kartlar için.
 
 ## Yerelde açmak
 
