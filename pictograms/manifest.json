@@ -207,6 +207,74 @@
       ]
     },
     {
+      "id": "wallet",
+      "name": "Wallet",
+      "file": "lottie/wallet.json",
+      "category": "Finans",
+      "tags": [
+        "cüzdan",
+        "para",
+        "ödeme",
+        "bakiye",
+        "money"
+      ]
+    },
+    {
+      "id": "cards",
+      "name": "Cards",
+      "file": "lottie/cards.json",
+      "category": "Finans",
+      "tags": [
+        "kart",
+        "kredi kartı",
+        "banka kartı",
+        "ödeme",
+        "card"
+      ]
+    },
+    {
+      "id": "success-with-conditions",
+      "name": "Success with conditions",
+      "file": "lottie/success-with-conditions.json",
+      "category": "Durum",
+      "tags": [
+        "başarılı",
+        "koşullu",
+        "onay",
+        "uyarı",
+        "tik",
+        "ünlem"
+      ]
+    },
+    {
+      "id": "partial-failure",
+      "name": "Partial failure",
+      "file": "lottie/partial-failure.json",
+      "category": "Durum",
+      "tags": [
+        "kısmi hata",
+        "kısmen başarılı",
+        "hata",
+        "başarısız",
+        "tik",
+        "çarpı"
+      ]
+    },
+    {
+      "id": "chat",
+      "name": "Chat",
+      "file": "lottie/chat.json",
+      "category": "Etkileşim",
+      "tags": [
+        "sohbet",
+        "mesaj",
+        "konuşma",
+        "yazışma",
+        "destek",
+        "message"
+      ]
+    },
+    {
       "id": "placeholder-02",
       "name": "Hediye",
       "file": "lottie/campaign.json",
